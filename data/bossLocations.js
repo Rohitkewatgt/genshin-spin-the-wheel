@@ -799,6 +799,12 @@ const bossLocations = {
     mapImage: "assets/maps/chimeric-winged-lion.png"
 },
 
+"Guardian Blade of Drifting Snow": {
+    region: "Snezhnaya",
+    location: "Fellfrost Peak",
+    mapImage: "assets/maps/guardian-blade-of-drifting-snow.png"
+},
+
 // Snezhnaya — Local Legends
 
 "Churin": {

@@ -51,11 +51,11 @@ const bosses = [
     "Radiant Moongecko",
 
 
-    // Snezhnaya 7.0 World Bosses
+    // Snezhnaya World Bosses
 
     "Immortal Construct",
     "Chimeric Winged Lion",
-
+"Guardian Blade of Drifting Snow",
 
     // Weekly Bosses
 
